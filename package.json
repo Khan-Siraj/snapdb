@@ -1,0 +1,12 @@
+{
+  "name": "snapdb",
+  "version": "1.0.0",
+  "description": "A fast, lightweight, Redis-inspired in-memory key-value database for Node.js.",
+  "license": "ISC",
+  "author": "Siraj Khan",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
