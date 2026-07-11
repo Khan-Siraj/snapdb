@@ -21,7 +21,7 @@ class StorageEngine {
          *
          * @throws {TypeError} If the key is not a non-empty string.
          *
-         * @returns {void}
+         * @return {void}
     */
     set(key, value) {
 
