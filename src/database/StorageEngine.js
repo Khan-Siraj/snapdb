@@ -9,7 +9,7 @@ class StorageEngine {
     */
     #validateKey(key) {
         if (typeof key !== "string" || key.trim() === "") {
-            throw new Error("Key must be a non-empty string.")
+            throw new TypeError("Key must be a non-empty string.")
         }
     }
 
