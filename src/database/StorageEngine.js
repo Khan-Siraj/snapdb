@@ -6,14 +6,11 @@ class StorageEngine {
         *
         * @param {string} key - unique identifier for validation.
         * @throws {TypeError} if key is not a non-empty string
-        * @return {boolean} if key is valid
     */
     #validateKey(key) {
         if (typeof key != "string" || key.trim() == "") {
             throw new Error("Key must be a non-empty string.")
         }
-
-        return true
     }
 
     /**
