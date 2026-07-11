@@ -33,5 +33,26 @@ class StorageEngine {
         this.#store.set(key, value)
     }
 
+    /** 
+         * Get the value associated with the specified key
+         * @param {string} key - unique identifier for lookup into map 
+         * @throws {TypeError} If key is not a non-empty string.
+         * @return {any} Returns the element associated with the specified key. If no element is associated with the specified key, undefined is returned.
+         * Use has(key) to check the key exists. 
+        */
+    get(key) {
+        this.#validateKey(key)
+        return this.#store.get(key)
+    }
 
+    /** 
+         * Check the specified key exists or not
+         * @param {string} key - unique identifier for lookup into map 
+         * @throws {TypeError} If key is not a non-empty string.
+         * @return {boolean} Returns true if key exists false if not.
+        */
+    has(key) {
+        this.#validateKey(key)
+        return this.#store.has(key)
+    }
 }
